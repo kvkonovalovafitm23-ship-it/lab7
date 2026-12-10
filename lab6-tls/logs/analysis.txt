@@ -1,0 +1,31 @@
+Період логу: 2026-12-09 22:20:54 — 2026-12-09 22:21:17
+
+== Кількість подій ==
+  TLS_OK              11
+  AUTH_OK             5
+  DATA_OK             4
+  TLS_HANDSHAKE_FAIL  4
+  ACCESS_DENIED       1
+  DATA_BAD_HASH       1
+  AUTH_FAIL           4
+  LOCKOUT             1
+  BLOCKED             1
+  BAD_REQUEST         1
+
+== TLS-версії == {'TLSv1.3': 11}
+== Шифри == {'TLS_AES_256_GCM_SHA384': 11}
+== Передано даних: 311 байт ==
+
+== Нетипові випадки ==
+  [!] 4 невдалих автентифікацій з IP 127.0.0.1 (можливий підбір пароля)
+  Користувач 'alice': 3 невдач
+  Користувач 'hacker': 1 невдач
+  [!] Невдалих TLS-рукостискань: 4
+      2026-12-09 22:20:55,878 WARNING TLS_HANDSHAKE_FAIL ip=127.0.0.1:51402 err=[SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:1001)
+      2026-12-09 22:20:55,930 WARNING TLS_HANDSHAKE_FAIL ip=127.0.0.1:60812 err=[SSL: SSLV3_ALERT_BAD_CERTIFICATE] sslv3 alert bad certificate (_ssl.c:1001)
+      2026-12-09 22:20:56,063 WARNING TLS_HANDSHAKE_FAIL ip=127.0.0.1:51420 err=[SSL: HTTP_REQUEST] http request (_ssl.c:1001)
+      2026-12-09 22:20:56,092 WARNING TLS_HANDSHAKE_FAIL ip=127.0.0.1:51432 err=[SSL: UNSUPPORTED_PROTOCOL] unsupported protocol (_ssl.c:1001)
+  [!] Блокувань (LOCKOUT, код 429): 1
+  [!] Спроб входу під час блокування (BLOCKED): 1
+  [!] Запитів без автентифікації (код 403): 1
+  [!] Порушень цілісності: 1

@@ -1,0 +1,24 @@
+2026-12-09 22:20:55,615 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:55,671 INFO AUTH user=alice code=200
+2026-12-09 22:20:55,672 INFO SEND code=200 bytes=58 resp_integrity=True
+2026-12-09 22:20:55,727 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:55,801 INFO AUTH user=alice code=200
+2026-12-09 22:20:55,801 INFO SEND code=200 bytes=186 resp_integrity=True
+2026-12-09 22:20:55,878 ERROR CERT_VERIFY_FAIL self-signed certificate
+2026-12-09 22:20:55,931 ERROR CERT_VERIFY_FAIL IP address mismatch, certificate is not valid for '127.0.0.2'.
+2026-12-09 22:20:55,981 INFO TLS_OK host=127.0.0.1 version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:56,036 INFO AUTH user=alice code=200
+2026-12-09 22:20:56,036 INFO SEND code=200 bytes=30 resp_integrity=True
+2026-12-09 22:20:56,268 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:56,328 INFO AUTH user=alice code=401
+2026-12-09 22:20:56,388 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:56,445 INFO AUTH user=alice code=401
+2026-12-09 22:20:56,501 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:56,558 INFO AUTH user=alice code=401
+2026-12-09 22:20:56,608 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:56,667 INFO AUTH user=hacker code=401
+2026-12-09 22:20:56,723 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:20:56,723 INFO AUTH user=alice code=429
+2026-12-09 22:21:17,775 INFO TLS_OK host=localhost version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384
+2026-12-09 22:21:17,827 INFO AUTH user=alice code=200
+2026-12-09 22:21:17,827 INFO SEND code=200 bytes=37 resp_integrity=True
